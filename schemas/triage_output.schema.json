@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "triage_output",
+  "type": "object",
+  "required": ["category", "priority", "sentiment", "language", "entities", "escalate", "escalate_reason"],
+  "properties": {
+    "category": {"type": "string"},
+    "priority": {"type": "string", "enum": ["P1", "P2", "P3", "P4"]},
+    "sentiment": {"type": "string"},
+    "language": {"type": "string"},
+    "entities": {
+      "type": "object",
+      "properties": {
+        "account_id": {"type": ["string", "null"]},
+        "error_code": {"type": ["string", "null"]},
+        "product_area": {"type": ["string", "null"]}
+      }
+    },
+    "escalate": {"type": "boolean"},
+    "escalate_reason": {"type": ["string", "null"]}
+  }
+}

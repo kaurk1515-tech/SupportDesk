@@ -1,0 +1,6 @@
+# Promptfoo config skeleton. Fill in providers and tests from data/golden_v1.
+description: TicketPilot evals on golden_v1
+prompts: []
+providers: []
+tests: []
+# Code checks to add: is-json, schema valid, category in org list, P1 recall, PII regex, language match.

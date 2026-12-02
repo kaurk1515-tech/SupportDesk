@@ -1,0 +1,12 @@
+# Single place for model pins. Change here, re-run evals, log in docs/decision-log.md.
+triage:
+  model: TBD_PIN_EXACT_VERSION
+  temperature: 0
+draft:
+  model: TBD_PIN_EXACT_VERSION
+  temperature: 0
+judge:
+  model: TBD_DIFFERENT_FAMILY_THAN_APP
+  temperature: 0
+fallback:
+  model: TBD

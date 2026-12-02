@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "draft_output",
+  "type": "object",
+  "required": ["reply_text", "citations", "needs_human"],
+  "properties": {
+    "reply_text": {"type": "string"},
+    "citations": {"type": "array", "items": {"type": "string"}},
+    "macros_used": {"type": "array", "items": {"type": "string"}},
+    "needs_human": {"type": "boolean"}
+  }
+}
