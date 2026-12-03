@@ -1,4 +1,4 @@
-# TicketPilot
+# Ticketmaster
 
 AI layer for B2B SaaS support teams. It triages tickets, drafts replies grounded in each company's own knowledge with citations, and proposes account actions that a human approves. Evals are a release gate, not an afterthought.
 
