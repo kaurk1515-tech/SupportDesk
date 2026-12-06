@@ -1,5 +1,5 @@
 # Promptfoo config skeleton. Fill in providers and tests from data/golden_v1.
-description: TicketPilot evals on golden_v1
+description: SupportDesk evals on golden_v1
 prompts: []
 providers: []
 tests: []
